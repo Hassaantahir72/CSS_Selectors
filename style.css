@@ -1,0 +1,30 @@
+h2{
+    color: blue;
+}
+.heading{
+    color: aqua;
+}
+#green{
+    color: green;
+}
+article > h2{
+    color: red;
+}
+section h3{
+    color: brown;
+}
+*{
+    color: rgb(189, 36, 122);
+}
+a:visited{
+    color: rgb(6, 130, 89);
+}
+a:active{
+    color: rgb(201, 127, 37);
+}
+a:link{
+    color:gray;
+}
+button:hover{
+    color: green;
+}
